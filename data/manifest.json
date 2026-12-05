@@ -1,0 +1,450 @@
+{
+  "retrieved_utc": "2026-12-05T19:47:42.180390+00:00",
+  "source_project": "https://github.com/llimllib/nba_data",
+  "source_dictionary": "https://github.com/llimllib/nba_data/blob/main/docs/DATA_DICTIONARY.md",
+  "season_end_years": [
+    1997,
+    2025
+  ],
+  "players": 2756,
+  "team_games": 68632,
+  "appearances": 709717,
+  "snapshot_sha256": "a91c78cd833673d9c8e58d84c7e296108cf0bcbfb69c4ab6efb3ad70f519db87",
+  "files": [
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=1997/data.parquet",
+      "sha256": "72f975032294693a75c75319ed664765e591010038b64cfc300f6ad02f91054f",
+      "bytes": 1367691
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=1997/data.parquet",
+      "sha256": "135eb6a14d4ae03776b0e8d0055a809eb07973d2528ccfaace29bdec076dd756",
+      "bytes": 5241
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=1997/data.parquet",
+      "sha256": "f77d03733bdaf3fc40356b99a7920c475a47a79f02811be79d6c5761726789e0",
+      "bytes": 2190
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=1998/data.parquet",
+      "sha256": "bffc2f5c0e5da60028b23455d8c69dc466062d338b95b4c07390763f8a7bb1a6",
+      "bytes": 1377193
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=1998/data.parquet",
+      "sha256": "b72475b3c75082347718d13636501ea84631d3d39619c10a0652bfcef13655a5",
+      "bytes": 5216
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=1998/data.parquet",
+      "sha256": "e017c46076683f1bbee860e2bade77e1f8a4f0cde56fb968629cb7ef914f7e5d",
+      "bytes": 2192
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=1999/data.parquet",
+      "sha256": "265856517815fc03e8d8e22f7358ec636b73acab10030afc56217f8b7145be37",
+      "bytes": 913198
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=1999/data.parquet",
+      "sha256": "372aa6c09d864b47a18a24309f14c8c69690fa157a5436ed35197b1e28967487",
+      "bytes": 5264
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=1999/data.parquet",
+      "sha256": "ccb526c6e9b7b1d8e7db792f2426206cd91644ae84241859dcd045dd24d9d828",
+      "bytes": 2123
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2000/data.parquet",
+      "sha256": "dfb4fd4072244befeb9effa9629e70bbdb955b36513bf0757ebbb98f2e1e82db",
+      "bytes": 1365961
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2000/data.parquet",
+      "sha256": "0f0489c8bd181c7dec48edefb66ecaebf21edfcf914823da4b093ff0848a14c4",
+      "bytes": 5254
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2000/data.parquet",
+      "sha256": "f04d1ce7118913eda69d026c9e472c1578f3cfae527ee7c4a18a285a4b8fa03b",
+      "bytes": 2192
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2001/data.parquet",
+      "sha256": "50c4a7f4c0caba794363d21703aa09d1cdd6bda1fd39f784a7425d16719f7f4b",
+      "bytes": 1351465
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2001/data.parquet",
+      "sha256": "20514808f5109e3568fadb01428da2c7f558bee444d1a87a454626ec54b072e2",
+      "bytes": 5399
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2001/data.parquet",
+      "sha256": "8ab78de1518bf3a39483aa7f7a3d4d3f85457d7aab749a86f4aed2b2b46fcb30",
+      "bytes": 2192
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2002/data.parquet",
+      "sha256": "62d57e9ce5af53922449ccd152f523bdb703a5be2216e70819414a373b0d7d94",
+      "bytes": 1341776
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2002/data.parquet",
+      "sha256": "9f664be5208ac78e5df4b5c45c5b43ebee4c331bcffad543de8d9d86958d899d",
+      "bytes": 5397
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2002/data.parquet",
+      "sha256": "37658b45c90634732797a8a49f15579b2d70ed0a2e7ba2dd5e4fce50b80caf72",
+      "bytes": 2189
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2003/data.parquet",
+      "sha256": "4df5091b79d4940433bb349650a6dc03f5d92d76a9c1930fc93603d6dbd53965",
+      "bytes": 1367996
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2003/data.parquet",
+      "sha256": "c16b3ec3759436801a468cba5de3762e478ccefee23624d699c35213984ef7b0",
+      "bytes": 5932
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2003/data.parquet",
+      "sha256": "b73cd620abcc4c70eaede3f434a821ccab676cf1afc699ff126e560f8cb60bc3",
+      "bytes": 2190
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2004/data.parquet",
+      "sha256": "7a460750008ca8f7be62634f43572ab9c8cf8101f2b24451827b4fb1da9652b0",
+      "bytes": 1368214
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2004/data.parquet",
+      "sha256": "a25dd70fea96477a0d4f7b03de75c232b34eac21a9127344373c46cc87e36506",
+      "bytes": 5878
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2004/data.parquet",
+      "sha256": "efba8ae974ff4b712603d2424ef81e590416e6c71606ebd956fad39974ccb7cb",
+      "bytes": 2190
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2005/data.parquet",
+      "sha256": "83662facc36fef3525acbc1b17096658d764a67a88aafb48947d044419d9db79",
+      "bytes": 1480311
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2005/data.parquet",
+      "sha256": "2c48551bc905190caca8009f2bc4ec96c23dba11ae4109e97e9bbdcfb891d088",
+      "bytes": 6120
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2005/data.parquet",
+      "sha256": "f648647a384cadabba7e701ecd543de705d6ebce48ccae3bf290fc8028086b1a",
+      "bytes": 2238
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2006/data.parquet",
+      "sha256": "315c603c625f5a2b6123a48ac32605442dc3ae2ad3c92266310f9c080a9eacad",
+      "bytes": 1517686
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2006/data.parquet",
+      "sha256": "76719f491576b67cac54de6694d812b47f489337d41dc17d8e7853bdab66d3ab",
+      "bytes": 6278
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2006/data.parquet",
+      "sha256": "0cc1db7a1b5c17035a28edea3f61d0aa66df9062c923df33290fef23b1d0d033",
+      "bytes": 2249
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2007/data.parquet",
+      "sha256": "bf594dbe485a0ee29e529199e46316ab85f96ce1644c638bd423262f43d43b4b",
+      "bytes": 1547359
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2007/data.parquet",
+      "sha256": "d628a747db7eebd150996b898ac3b10976584f3bd4f1abe3c1f1e2faa9279429",
+      "bytes": 6251
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2007/data.parquet",
+      "sha256": "1d88e447d7f71dce52f3e065b8d78fb4a9443e97460bed1fe868942a42e42341",
+      "bytes": 2249
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2008/data.parquet",
+      "sha256": "dc2f4393e6342f822649e37c06ecfd469c1e7df3369146d4ded4bc1e8b95b022",
+      "bytes": 1576640
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2008/data.parquet",
+      "sha256": "5b4c8b695c0fa03487bdf489cfed1db92d94d5ad0d77ba3d771376aa1a56a8e2",
+      "bytes": 6624
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2008/data.parquet",
+      "sha256": "d4e0dc968dd236c93cba2743ab3f4908f4610cdfc56bfa2658f3d69c292b6633",
+      "bytes": 2374
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2009/data.parquet",
+      "sha256": "89b6f3175fd3949f47cc630ef92c5483911b17461bc5edf3f3e9a92c9dd27b3e",
+      "bytes": 1541311
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2009/data.parquet",
+      "sha256": "ed15e7c43b4b876bc1a7646c98aa07b180344247666d97e5fc2be6810f519874",
+      "bytes": 6377
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2009/data.parquet",
+      "sha256": "cc52539b6d8cc614d77164aacb452fab8d148786078aceecf397926914a616f0",
+      "bytes": 2284
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2010/data.parquet",
+      "sha256": "2fa6eb61cf0c46a5f80e565cece0a240d3de31a50b1fcd1734a1743f22a3ade1",
+      "bytes": 1546436
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2010/data.parquet",
+      "sha256": "bae6583f027ade87b8899e7103eb59040fab438e7ccfcbec96bb5dddf8a420e3",
+      "bytes": 6207
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2010/data.parquet",
+      "sha256": "65389ad7aaa12ebb9dbc00ff041bab78ce787aec45e9ccc16392353b0c68c41f",
+      "bytes": 2223
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2011/data.parquet",
+      "sha256": "4bdfd03b37236c054a7282c2e9fa5685e8df4368abb69645657c39ede897416d",
+      "bytes": 1564330
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2011/data.parquet",
+      "sha256": "632662ba8a6b3a94c6b53cc36ae849d96110a58f028b112ceded811fe3bada3e",
+      "bytes": 6361
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2011/data.parquet",
+      "sha256": "068ed55464cf413731a969475c9759931f533fcf70cc6179c6a456ab3d94a325",
+      "bytes": 2231
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2012/data.parquet",
+      "sha256": "e4e5effe3a2eaa16327b7f3bfd373c70934b52d4f477386f0b38cf5155d53734",
+      "bytes": 1236660
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2012/data.parquet",
+      "sha256": "9a7a6544eecd09489125ccea5c27acc5881ad34dfc21e5e60e74d95a055a7a7b",
+      "bytes": 6237
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2012/data.parquet",
+      "sha256": "71cd1875c26469e56366f8525befc6975d929af28bb34775ea1203edf32be106",
+      "bytes": 2182
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2013/data.parquet",
+      "sha256": "aac022ae62eb7413d84d5be2766834ac2b71b14207eec01d4e57226db98b5401",
+      "bytes": 1601083
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2013/data.parquet",
+      "sha256": "25e63472f653215420e57178404c67f27cefb616234f0cb6bd2ba2b905b7b6fa",
+      "bytes": 6748
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2013/data.parquet",
+      "sha256": "7f6a7863823f4f4be75e25fc7186603a68125412b51e54945a9f2aa6bfd1f2d4",
+      "bytes": 2270
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2014/data.parquet",
+      "sha256": "988bfdf665893ea87aa7d72af02373255ae9af1b414870bda799ba5d539b9673",
+      "bytes": 1580395
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2014/data.parquet",
+      "sha256": "93171cc7d40240c72ce3f7a24d8454a4771f79438be314c5407758337c10dc27",
+      "bytes": 7132
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2014/data.parquet",
+      "sha256": "afa1d5a0a7ad0104d4d735755fa32d8dd4cdffc17a851415f89bb25e8da7d529",
+      "bytes": 2210
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2015/data.parquet",
+      "sha256": "8be6e39f9f7431015b81795c20aada4d475a3967f19ce70b05bf6015377ceb4d",
+      "bytes": 1601065
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2015/data.parquet",
+      "sha256": "abc8b76f3f0c69d3385d9bcacadf1af9e14f1be7a78de806b50bade5dfe2107e",
+      "bytes": 7289
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2015/data.parquet",
+      "sha256": "b98801c6ed0723d9bd9f19d779bea9b954428d187b286184ee6032fe08925a08",
+      "bytes": 2231
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2016/data.parquet",
+      "sha256": "6875ef5245ee653fb0c8cd2257d09eba81d0645a564c5a57b0693d3be52b9c0a",
+      "bytes": 1616455
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2016/data.parquet",
+      "sha256": "3b724de27a77f0c9c80ff97ec37a69e7c8629654a65e8e3ad6fca23e97606269",
+      "bytes": 7159
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2016/data.parquet",
+      "sha256": "e4168574100ba70002d19884a9113d9e451e7d6288b26bd2184c20da4ba730f9",
+      "bytes": 2254
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2017/data.parquet",
+      "sha256": "98a0ca9890ea831276059cadc837439372bd7b613c7d6b5a51ca6380554c8827",
+      "bytes": 1589918
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2017/data.parquet",
+      "sha256": "6d6e1d9328748ee737210d2b83d8c5b7c3238c156aa5d075591ece75f1092a09",
+      "bytes": 7222
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2017/data.parquet",
+      "sha256": "88428422584b76c8e4a1bdec369e1276491d64fea6f2a5137b86083031346fc9",
+      "bytes": 2227
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2018/data.parquet",
+      "sha256": "c85d95c9516468aba14d4afb7de9ba693754d3fb407a529a89ca0ee35af48611",
+      "bytes": 1618976
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2018/data.parquet",
+      "sha256": "8f97b91aa614c3bb1b5d114bb9e16ba726b655f2fa6e13b73c3cdd92917aea83",
+      "bytes": 8136
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2018/data.parquet",
+      "sha256": "b6abc8c84f10fc373817ba4146dd123e1aa607e6a202da2c5edf5e91de0dcc6d",
+      "bytes": 2211
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2019/data.parquet",
+      "sha256": "c47e47e027c63271cb5e52d85bb7b5855ab338bc176b71a0327f9870d3d0b844",
+      "bytes": 1634095
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2019/data.parquet",
+      "sha256": "04da8f92df74356f3b0ec1262916fcd7c7aed9176cc7bcb206fa5f7f92f10886",
+      "bytes": 8764
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2019/data.parquet",
+      "sha256": "494ace34c9dfcf15d8de7b935eca819804dcab641f9298599ab15289d3130c57",
+      "bytes": 2270
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2020/data.parquet",
+      "sha256": "33b2b4be41b9f26a3e249f572d936a341f2a2165e83461267b1a635e552e7200",
+      "bytes": 1492805
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2020/data.parquet",
+      "sha256": "813b6f5e470ff27ed1273326ffd92e7851cc18919ce743f7bb2d92ce0e729c8d",
+      "bytes": 8663
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2020/data.parquet",
+      "sha256": "cc8620e37e7e7e533fe95527c544c2d8f2e30efb6d7800610c02ea36ee1c5c5f",
+      "bytes": 2277
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2021/data.parquet",
+      "sha256": "e162c06ebf9d1bf19c6cef955142f24213e602c632823f045a39958e76eb95b4",
+      "bytes": 1458632
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2021/data.parquet",
+      "sha256": "7bc76209d85fd15a59503c5e89604c9d414827553e6a597339046db20014eb89",
+      "bytes": 7270
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2021/data.parquet",
+      "sha256": "ae816d5fe0becd79624542c32de1d04ca6570c34fd27e6d99bcc264b77815856",
+      "bytes": 2166
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2022/data.parquet",
+      "sha256": "6cea151853bbd901b84ddff93100eb571c6f8ca73d7124bcf0d127d6a06deb0e",
+      "bytes": 1622132
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2022/data.parquet",
+      "sha256": "808a76bcef87a467993e425df6ac2d1c3263e8f2f34d171c3653c542a97ced95",
+      "bytes": 7890
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2022/data.parquet",
+      "sha256": "9653feeef9d067330d6169e6a3cb575d511be88e411635de415a75a4523eecd6",
+      "bytes": 2166
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2023/data.parquet",
+      "sha256": "5f378f06b35f36bf2aa928d2fb77c4d14ed87a4f43161f43b4e4de30c601638e",
+      "bytes": 1608541
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2023/data.parquet",
+      "sha256": "4d5fb7a6280a164be5ebb58ec5ccd19c414689647a78bd8de26458a9a19353be",
+      "bytes": 8030
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2023/data.parquet",
+      "sha256": "9c981d780d83eb492bfc255812f4116faa0ed6cca7920f682a73af9442dfab34",
+      "bytes": 2153
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2024/data.parquet",
+      "sha256": "73ad4a13099b63e3ba4d3bc3d8b2da0b400aea556b265af5004fc1a17452e851",
+      "bytes": 1637665
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2024/data.parquet",
+      "sha256": "4f9cf191eea3199c79e419ac13bacbecfffed10b9c03f8c23916ae36d8209d6a",
+      "bytes": 8417
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2024/data.parquet",
+      "sha256": "dc25d83329a9a667ba08338b4cf583ad03d7bc7489c8fc840562ff61a80bcf7d",
+      "bytes": 2414
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_game_logs/season=2025/data.parquet",
+      "sha256": "e974d0e94025b1bbb00af90441f943938230122304c9677c850dc134cff1d3bb",
+      "bytes": 1651318
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/player_seasons/season=2025/data.parquet",
+      "sha256": "17b810dce181fcf3abf29952663471744ab1a5d17270142db97fc38ccd277933",
+      "bytes": 7980
+    },
+    {
+      "url": "https://basketball-data.billmill.org/nba/stats/team_seasons/season=2025/data.parquet",
+      "sha256": "31c2ca82c73bd4f22d15eca1d0d2c1ce9b9caea04d63ed5a0bc076076352566d",
+      "bytes": 2386
+    }
+  ]
+}
